@@ -1,0 +1,12 @@
+{
+  "name": "sos-backend-demo",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo": "node demo.cjs",
+    "test": "node --test"
+  }
+}
